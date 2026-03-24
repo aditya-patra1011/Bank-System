@@ -1,0 +1,7 @@
+Account Created Successfully
+Name: .Aditya
+Account No: 1234567890
+Deposited: ₹2000.0
+Current Balance: ₹2000.0
+Deposited: ₹2000.0
+Current Balance: ₹4000.0
